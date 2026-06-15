@@ -1,0 +1,68 @@
+@media screen and (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        right: 0px;
+        height: 100vh;
+        top: 0;
+        background-color: rgba(11, 15, 25, 0.98);
+        border-left: 1px solid var(--glass-border);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 75%;
+        transform: translateX(100%);
+        transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        padding: 8rem 3rem;
+        gap: 3rem;
+    }
+
+    .burger {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-active {
+        transform: translateX(0%);
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .hero-cta .btn {
+        display: flex;
+        margin: 1.5rem auto;
+        justify-content: center;
+        max-width: 260px;
+    }
+
+    .btn-secondary {
+        margin-left: auto;
+    }
+
+    .about-card, .contact-form {
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+}
+
+.burger div {
+    width: 25px;
+    height: 2px;
+    background-color: var(--text-bright);
+    margin: 6px;
+    transition: var(--transition-smooth);
+}
+
+.toggle .line1 { transform: rotate(-45deg) translate(-5px, 6px); background-color: var(--neon-pink); }
+.toggle .line2 { opacity: 0; }
+.toggle .line3 { transform: rotate(45deg) translate(-5px, -6px); background-color: var(--neon-pink); }

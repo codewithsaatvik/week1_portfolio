@@ -1,0 +1,21 @@
+:root {
+    /* Cyber Theme Neon Color Palette */
+    --neon-blue: #00f2fe;
+    --neon-cyan: #4facfe;
+    --neon-purple: #7f00ff;
+    --neon-pink: #ff007f;
+    --neon-orange: #ff416c;
+    --neon-green: #00ff87;
+    
+    /* System Colors */
+    --dark-bg: #0b0f19;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --text-bright: #f1f5f9;
+    --text-muted: #94a3b8;
+    
+    /* Settings */
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --border-radius-lg: 16px;
+    --font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
